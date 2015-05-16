@@ -1,4 +1,4 @@
-# scene.ar c64 projects!
+# (demo)scene.ar c64 projects!
 
 
 ## Team
