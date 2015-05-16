@@ -7,6 +7,7 @@
 * Fear (Graficos, code?)
 * aLS (Electronica, code?)
 * acid (Code, Drogas)
+* munshkr (códigos/música)
 * agregarse por aqui...
 
 _Inviten a quien quieran invitar :)_
