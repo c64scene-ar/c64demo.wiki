@@ -20,6 +20,7 @@ irc.efnet.org #scene.ar
   * Para OSX estoy usando http://dustlayer.com/, los tuts estan buenos, el codigo queda re lindo organizado, y los bindings para Vice (emulador) en SublimeText son lo mejor que le paso a la humanidad
   * Tuts: http://codebase64.org/doku.php?id=base:demo_programming
   * Mas: https://digitalerr0r.wordpress.com/2011/03/19/commodore-64-programming-a-quick-start-guide-to-c-64-assembly-programming-on-windows/
+  * Mas: https://www.facebook.com/0xc64
 
 * Repositorio: https://github.com/fmuttis/c64demo
 * Music: Toshi? Sino se puede usar un tune .SID cualquiera, no esta mal visto rippear, siempre y cuando se mencione al autor. Igual tiene mas onda hacer uno :).
