@@ -1,4 +1,4 @@
-# Welcome to the C64Demo wiki!
+# scene.ar c64 projects!
 
 
 ## Team
@@ -11,6 +11,8 @@
 
 _Inviten a quien quieran invitar :)_
 
+## IRC
+irc.efnet.org #scene.ar
 
 ## Demo/Intro Project
 * Deadline: Sabado 4 de Julio, 18:00 (.se timezone, que parece ser UTC+1) - Puede fallar, si falla, podemos llevarla a cualquier otra demoparty que tenga categoria C64 :)
