@@ -11,24 +11,14 @@ No scopes in KickAsm unless absolutely necessary.
 For labels, variable names, file names, etc, use all-lowercase. Use underscores if necessary. Not UglyCase.
 
 ## Directory Structure
-> .
-> ├── LICENSE
-> ├── README.md
-> ├── bin
-> │   ├── index.sym
-> │   ├── index.vs
-> │   ├── index_BuildLog.txt
-> │   └── index_Compiled.prg
-> ├── index.asm
-> └── src
->     ├── fx
->     │   ├── colorwash_data.asm
->     │   └── colorwash_sub.asm
->     ├── init
->     │   ├── clearscreen_init.asm
->     │   ├── statictext_data.asm
->     │   └── statictext_init.asm
->     ├── main.asm
->     └── res
->         ├── jeff_donald.sid
->         └── load_resources.asm
+The directory tree is divided with the following structure:
+
+* src/ 
+  * index.asm     includes all asm files in the right order.
+  * main.asm   calls initialization routines and orchestrates the whole thing
+  * fx/           contains effect related asm files
+  * fx/effect_name_data.asm contains tables used by effect_name_sub.asm
+  * fx/effect_name_sub.asm contains implementation for the effect effect_name
+  * init/ contains initialization related asm files
+  
+
