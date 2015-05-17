@@ -3,13 +3,12 @@ If it doesn't compile, DO NOT COMMIT.
 
 ## KickAssembler
 Compile with kickassembler!
+### Kick Assembler notes
+No Kick Asssember scopes unless absolutely necessary. 
+If you can do something faster in asm than using a kick assembler macro, benchmark and use pure asm.
 
 ## Indentation
 Tabwidth: 4, use spaces.
-
-## Kick Assembler notes
-No Kick Asssember scopes unless absolutely necessary. 
-If you can do something faster in asm than using a kick assembler macro, benchmark and use pure asm.
 
 ## Avoid UglyCase
 For labels, variable names, file names, etc, use all-lowercase. Use underscores if necessary. Not UglyCase.
