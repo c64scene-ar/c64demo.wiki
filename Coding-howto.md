@@ -1,6 +1,8 @@
 ## Style
 Four spaces per tab
-No scopes in KickAsm
+
+No scopes in KickAsm unless absolutely necessary
+
 Follow the already existing code
 
 ## Tree
