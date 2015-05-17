@@ -1,3 +1,6 @@
+## Devel
+Only commit code that compiles
+
 ## Style
 Four spaces per tab
 
