@@ -1,19 +1,18 @@
 # (demo)scene.ar c64 projects!
 
+## IRC
+irc.efnet.org #scene.ar
 
 ## Team
 * Toshi (Music/Coding/Know-how de miles de cosas)
 * Topo (Electronica, code?)
 * Fear (Graficos, code?)
 * aLS (Electronica, code?)
-* acid (Code, Drogas)
+* acid (Code)
 * munshkr (códigos/música)
 * agregarse por aqui...
 
 _Inviten a quien quieran invitar :)_
-
-## IRC
-irc.efnet.org #scene.ar
 
 ## Demo/Intro Project
 * Deadline: Sabado 4 de Julio, 18:00 (.se timezone, que parece ser UTC+1) - Puede fallar, si falla, podemos llevarla a cualquier otra demoparty que tenga categoria C64 :)
