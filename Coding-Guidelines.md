@@ -1,6 +1,9 @@
 ## Be a good person
 If it doesn't compile, DO NOT COMMIT.
 
+## KickAssembler
+Compile with kickassembler!
+
 ## Indentation
 Tabwidth: 4, use spaces.
 
