@@ -5,6 +5,7 @@ If it doesn't compile, DO NOT COMMIT.
 Compile with kickassembler!
 ### Kick Assembler notes
 No Kick Asssember scopes unless absolutely necessary. 
+
 If you can do something faster in asm than using a kick assembler macro, benchmark and use pure asm.
 
 ## Indentation
