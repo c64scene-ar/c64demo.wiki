@@ -1,14 +1,16 @@
-## Devel
-Only commit code that compiles
+## Be a good person
+If it doesn't compile, DO NOT COMMIT.
 
-## Style
-Four spaces per tab
+## Indentation
+Tabwidth: 4, use spaces.
 
-No scopes in KickAsm unless absolutely necessary
+## Kick Assembler scopes
+No scopes in KickAsm unless absolutely necessary. 
 
-Follow the already existing code
+# Case
+For labels, variable names, etc, use all-lowercase. Use underscores if necessary. Not UglyCase.
 
 ## Tree
-* /: index.asm load all required files
-* code/: *.asm
+* src/: index.asm load all required files
+* src/: *.asm
 * resources/: for now, only SIDs
