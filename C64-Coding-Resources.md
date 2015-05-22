@@ -6,3 +6,5 @@
   * Mas: https://digitalerr0r.wordpress.com/2011/03/19/commodore-64-programming-a-quick-start-guide-to-c-64-assembly-programming-on-windows/
   * Mas: https://www.facebook.com/0xc64
   * Ohhhh, gran guia de VIC: http://www.zimmers.net/cbmpics/cbm/c64/vic-ii.txt
+  * Bocha de lectura, https://archive.org/details/Commodore_64_Graphics_and_Sound_Programming
+
