@@ -7,4 +7,6 @@
   * Mas: https://www.facebook.com/0xc64
   * Ohhhh, gran guia de VIC: http://www.zimmers.net/cbmpics/cbm/c64/vic-ii.txt
   * Bocha de lectura, https://archive.org/details/Commodore_64_Graphics_and_Sound_Programming
+  * [C=Hacking zine](http://www.ffd2.com/fridge/chacking/)
+  * [disC=overy zine](http://www.ffd2.com/fridge/discovery/)
 
